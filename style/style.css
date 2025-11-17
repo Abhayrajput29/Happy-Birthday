@@ -231,6 +231,12 @@ body {
   z-index: 3;
   cursor: pointer;
 }
+.lydia-dp {
+  width: 180px;
+  height: 180px;
+  border-radius: 50%;
+  object-fit: cover;
+}
 
 /* Media Queries */
 @media screen and (max-height: 1000px) {
